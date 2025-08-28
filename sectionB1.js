@@ -1,10 +1,8 @@
 function generateFibonacci(n) {
-	if (n <= 0) {
-		console.log('invalid number');
-		}
-	if (n === 1){
-			console.log([0]);
-	}
+	if (n <= 0) 
+		return [];
+	if (n === 1)
+		return [0];
 	let fibnacciSequence = [0, 1];
 	for (let i = 2; i < n; i++) {
 		fibnacciSequence.push(fibnacciSequence[i - 1] + fibnacciSequence[i - 2]);
